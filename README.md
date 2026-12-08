@@ -59,7 +59,3 @@ streamlit run app/app.py
 - Labels come from the source of each message and some are unclear.
 - App scores are softmax outputs, not guaranteed probabilities. A Ham result does not prove a message is safe.
 
-## Credits
-
-- Original code: https://github.com/HuiLing990511/SMS-Phishing-Detection (used with the author's permission), reorganized and extended.
-- AI assistance was used with faculty approval and is acknowledged in the report.
