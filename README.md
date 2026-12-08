@@ -3,6 +3,10 @@
 Three-class SMS classification: **Ham**, **Spam**, and **Smishing** (SMS phishing).
 CS4083 Text Mining and Natural Language Processing · Effat University · Fall 2026
 
+## 🔗 Links
+
+- **Live App:** https://sms-scam-detection-4ejt7jqjecsbvdszowuzbd.streamlit.app/)
+- **Model on Hugging Face:** https://huggingface.co/jumanah-99/sms-scam-distilbert
 **Live app:** _paste the Streamlit link here_
 **Model on Hugging Face:** _paste the Hugging Face link here_
 
@@ -58,4 +62,6 @@ streamlit run app/app.py
 - English messages only, mostly older UK-style SMS.
 - Labels come from the source of each message and some are unclear.
 - App scores are softmax outputs, not guaranteed probabilities. A Ham result does not prove a message is safe.
+
+
 
